@@ -35,3 +35,6 @@
 
 - Данные хранятся в `localStorage` браузера, поэтому остаются только на этом устройстве.
 - Главные функции в `script.js`: `load()` загружает данные, `save()` сохраняет, `render()` перерисовывает экран.
+## Ссылки
+[Presentation](https://docs.google.com/presentation/d/1aDjBzmPTQ-4alxTaZXzWvGNzEus2bs8GxZbfxTUzvFM/edit?usp=drive_link)
+
