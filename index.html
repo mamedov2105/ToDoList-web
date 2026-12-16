@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-do List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="cover" class="cover">
+    <h1 class="cover__title">TO-DO LIST</h1>
+    <p class="cover__credit">made by eduardamirelly</p>
+    <button class="btn-pill" id="start">Get started</button>
+  </section>
+
+  <main id="app" class="app" hidden>
+    <header class="app__head">
+      <button class="icon-btn" id="back" aria-label="Back to lists" hidden>
+        <svg viewBox="0 0 36 36" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="16"/><path d="M20 12l-6 6 6 6M14 18h9"/></svg>
+      </button>
+      <h2 id="title" class="app__title">Lists</h2>
+    </header>
+    <div id="items" class="items"></div>
+    <div class="actions"><button class="btn-pill" id="add"></button></div>
+    <div id="empty" class="empty" hidden></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
